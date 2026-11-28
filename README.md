@@ -2,32 +2,36 @@
 
 # blockout-previs
 
-A free skill for Claude Code and Codex. Use before generating an AI video shot that has two or more people, real movement, or must connect to neighbouring shots (where things sit, who stands where). Build a grey-box 3D previs in Blender, render a small reference clip, and attach it to the video model. Skip it for one person talking, close-ups and empty shots.
+A free skill for **any AI agent that can use your computer** (Claude Code, Codex, Antigravity, Doubao Desktop Work Mode, etc.). Use before generating an AI video shot that has two or more people, real movement, or must connect to neighbouring shots (where things sit, who stands where). Build a grey-box 3D previs in Blender, render a small reference clip, and attach it to the video model. Skip it for one person talking, close-ups and empty shots.
 
-It is plain text. There are no scripts to run and nothing is sent anywhere.
+It is plain text. There are no hidden scripts to execute and nothing is sent anywhere.
 
-## Example output
+## Install in 10 seconds (no GitHub skills needed)
 
-To be added with the video for this skill.
+You do **not** need to know Git or command lines. Open any AI agent you already use and send this one sentence:
 
-## Video
+> `Please download the blockout-previs skill from https://github.com/YangGao2023/blockout-previs-skill and install the blockout-previs folder into your active skills directory (such as ~/.claude/skills, ~/.codex/skills, or ~/.gemini/config/skills), then tell me when you are ready.`
 
-Coming soon.
-
-## Install
+<details>
+<summary>Option 2: Manual install (for developers)</summary>
 
 Claude Code:
-
-```
+```bash
 git clone https://github.com/YangGao2023/blockout-previs-skill
 cp -r blockout-previs-skill/blockout-previs ~/.claude/skills/
 ```
 
-Codex: copy the same folder into `~/.codex/skills/`. On Windows, copy it into the `.claude\skills` or `.codex\skills` folder in your user directory. Start a new agent session, then ask for the task in plain words.
+Codex: copy the same folder into `~/.codex/skills/`. On Windows, copy it into `.claude\skills` or `.codex\skills` in your user directory, then start a new session.
+
+</details>
+
+## Example output & video
+
+Coming soon.
 
 ## More skills
 
-This skill is one of a full set for making videos with AI: script, shot prompts, acting, editing, covers, publishing and review. See [ai-video-skills](https://github.com/YangGao2023/ai-video-skills).
+This skill is one of a full set for making videos with AI: breaking down viral hits into your own skills, tech explainers, scripts, shot prompts, acting, editing, covers, publishing and review. See [ai-video-skills](https://github.com/YangGao2023/ai-video-skills).
 
 ## Run this skill from your phone: YAAH
 
